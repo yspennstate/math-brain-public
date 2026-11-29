@@ -445,7 +445,7 @@ _KW = {"T": (9, "two words for one thing"), "S": (7, "two spellings of one word"
        "M": (6, "two notations for one thing"), "R": (5, "two LaTeX forms for one thing")}
 
 
-_FIN = re.compile(r"\b(?:sharpe|drawdown|portfolio|backtest|trading strateg|hedg(?:e|ed|ing)|option premium|bitcoin|blockchain|"
+_FIN = re.compile(r"\b(?:sharpe|drawdown|portfolio|backtest|trading strateg|hedg(?:e|ed|ing)|option premium|"
                   r"transaction output|leveraged (?:fund|etf))", re.I)
 _SUF = r"(?:e|ed|es|ing|ation|ations|er|ers|able)"
 _GLOSS_CUE = (r"\b(?:writ(?:e|ing)|denot\w+|means?|meaning|notation|stands? for|where|defin\w+|convention|that is|i\.e\.|"

@@ -245,7 +245,7 @@ def selftest():
             ("a loop prompt", {"hook_event_name": "UserPromptSubmit", "prompt": "/loop fire this every 5 minutes; write papers"}),
             ("a continuation summary", {"hook_event_name": "UserPromptSubmit",
                                         "prompt": "This session is being continued from a previous conversation. referee paper"}),
-            ("an unrelated prompt", {"hook_event_name": "UserPromptSubmit", "prompt": "check the rebalancing bots tonight"}),
+            ("an unrelated prompt", {"hook_event_name": "UserPromptSubmit", "prompt": "check the backup jobs tonight"}),
             ("a brain memory about a paper", {"hook_event_name": "PreToolUse", "tool_name": "Bash", "tool_input": {
                 "command": "python ~/.claude/dreaming/brain.py remember ptrf_rejection --desc \"referee rejected the paper\""}}),
             ("ls", {"hook_event_name": "PreToolUse", "tool_name": "Bash", "tool_input": {"command": "ls -la"}}),

@@ -161,25 +161,25 @@ The fault these rules catch most often is one object called by several names.
 - P0152 one of: leveraged ETF / geared ETF
 - P0153 one of: volatility decay / volatility drag / beta slippage / variance drain
 - P0154 one of: roll yield / roll return / roll cost
-- P0155 one of: grid / ladder
-- P0156 one of: rung / grid level / grid line
+- P0155 one of: characteristic value / proper value
+- P0156 one of: vertex set / node set
 - P0157 one of: net asset value / fund value / fund equity
 - P0158 one of: borrow fee / borrow cost / borrow rate / stock loan fee
 - P0159 one of: theta / time decay
-- P0160 one of: gamma scalping / gamma trading / gamma harvesting / volatility harvesting
+- P0160 one of: sample mean / empirical mean
 - P0161 one of: market impact / price impact
 - P0162 one of: risk-free rate / riskless rate
 - P0163 one of: trading day / trading session / business day
 - P0164 one of: closing price / closing print / last price
-- P0165 one of: address / wallet
-- P0166 one of: unspent transaction output / unspent output / coin
-- P0167 one of: mixer / tumbler / mixing service
-- P0168 one of: block height / block number
-- P0169 one of: address cluster / entity / wallet cluster
-- P0170 one of: haircut rule / pro rata rule / proportional rule
-- P0171 one of: miner fee / transaction fee / network fee
-- P0172 one of: change output / change address
-- P0173 one of: exchange / custodial service / virtual asset service provider
+- P0165 one of: sample variance / empirical variance
+- P0166 one of: tail estimate / deviation bound
+- P0167 one of: convex hull / convex envelope
+- P0168 one of: lattice point / integer point
+- P0169 one of: Fourier coefficient / Fourier mode
+- P0170 one of: edge weight / edge cost
+- P0171 one of: orthonormal basis / orthonormal frame
+- P0172 one of: level set / contour set
+- P0173 one of: probability vector / stochastic vector
 - P0174 one of: this paper / this article / this note / this manuscript / this study / the present paper
 - P0175 one of: appendix / supplement / supplementary material / supplementary information
 - P0176 one of: panel / subfigure / subplot / subpanel
@@ -328,13 +328,13 @@ The fault these rules catch most often is one object called by several names.
 - P0319 one of: pseudocode / pseudo-code
 - P0320 one of: monotone / monotonic
 - P0321 one of: stop-loss / stop loss
-- P0322 one of: peel chain / peeling chain
+- P0322 one of: zeros / zeroes
 - P0323 one of: P&L / PnL / P/L / profit and loss
 - P0324 one of: rank-one / rank-1
 - P0325 one of: one-dimensional / 1-dimensional
 - P0326 one of: two-dimensional / 2-dimensional
 - P0327 one of: zero-mean / mean-zero
-- P0328 one of: Bitcoin / bitcoin
+- P0328 one of: Banach / banach
 - P0329 one of: Internet / internet
 - P0330 one of: email / e-mail
 - P0331 one of: online / on-line
@@ -537,7 +537,7 @@ The fault these rules catch most often is one object called by several names.
 - P0528 one of: in-the-money / ITM
 - P0529 one of: at-the-money / ATM
 - P0530 one of: days to expiry / DTE
-- P0531 one of: unspent transaction output / UTXO
+- P0531 one of: fast Fourier transform / FFT
 - P0532 one of: first-in-first-out / FIFO
 - P0533 one of: value at risk / VaR
 - P0534 one of: compound annual growth rate / CAGR
