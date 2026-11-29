@@ -18,6 +18,9 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 SUBSYSTEMS = {
     "dreaming": os.path.join(".claude", "dreaming"),
+    # The paper-writing rules (W01-W50, P0001-P1221). The dispatcher runs them from ~/.claude/dreaming/paper_writing_hooks;
+    # without this entry a new install had the rule files in the repo but not where the hooks look.
+    "paper_writing_hooks": os.path.join(".claude", "dreaming", "paper_writing_hooks"),
     # Dreaming scripts import shared helpers from ~/.claude/brain_graph/bin (session_kinds, live_membrane,
     # quarantine_rows); without this entry a new install had no such folder.
     "brain_graph": os.path.join(".claude", "brain_graph"),
