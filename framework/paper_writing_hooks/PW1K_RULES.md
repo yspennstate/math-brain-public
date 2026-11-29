@@ -949,8 +949,8 @@ The fault these rules catch most often is one object called by several names.
 - P0919 A p-value or 'statistically significant' with no test named.
 - P0920 A correlation described by an adjective; give the coefficient and the sample size.
 - P0921 A 'representative run' with no word on the others; say how it was chosen and where all runs are. 2 Sep: all simulation results go in the paper.
-- P0922 A Sharpe or Sortino ratio with no risk-free rate, return frequency or annualisation stated (18 Aug audit: Sortino on the flattering denominator).
-- P0923 A benchmark with no word on dividends; say total return or price only (18 Aug audit: a price-only benchmark flatters the strategy).
+- P0922 A Sharpe or Sortino ratio with no risk-free rate, return frequency or annualisation stated.
+- P0923 A benchmark with no word on dividends; say total return or price only.
 - P0924 A drawdown with no word on how it is measured (daily closes or intraday marks; realised, or a solved target).
 - P0925 A promise about returns (guaranteed, riskless, never loses); state the conditions and the measured worst case.
 - P0926 A caption identifies curves by colour alone; add line style or marker, since the page may be printed in grey.
@@ -1104,7 +1104,7 @@ The fault these rules catch most often is one object called by several names.
 - P1041 A caption too short to be read alone
 - P1042 Some captions end with a period and some do not
 - P1043 Simulations are reported with no seeds or number of runs
-- P1044 Returns are reported with no word on gross or net (18 Aug audit: a path labelled net was gross)
+- P1044 Returns are reported with no word on gross or net
 - P1045 A backtest with no statement of fills, commissions and borrow
 - P1046 Parameters are chosen and judged on the same data and the text does not say so
 

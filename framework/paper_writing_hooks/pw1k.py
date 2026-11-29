@@ -441,7 +441,7 @@ _DUMMY = set("ijklmnxyztsde")
 _RULES = None
 _KW = {"T": (9, "two words for one thing"), "S": (7, "two spellings of one word"), "N": (6, "one name spelled two ways"),
        "A": (5, "abbreviation and long form both in use"), "B": (4, "British and American spelling mixed"),
-       "P": (5, "two forms of one expression"), "F": (9, "two words for one thing"),   # F: judged only in a finance or chain paper
+       "P": (5, "two forms of one expression"), "F": (9, "two words for one thing"),   # F: judged only in a finance paper
        "M": (6, "two notations for one thing"), "R": (5, "two LaTeX forms for one thing")}
 
 
