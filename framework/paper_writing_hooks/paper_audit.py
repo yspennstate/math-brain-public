@@ -1,9 +1,8 @@
 # -*- coding: utf-8 -*-
 """paper_audit.py - an editor's audit of a paper by a reader that did not write it.
 
-His 12 Nov 2026 order after a journal declined a paper as "not thoroughly edited": "more editing, more auditing
-... i want more agents working on audit, making sure that the million rules i have, including no self
-introspection, are being followed".
+A journal declined a paper as not thoroughly edited. So every paper gets more editing and an audit by a reader
+that did not write it, against every rule in PAPER_RULES.md, the ban on self-introspection included.
 
   python paper_audit.py roster [N]          his papers, most lint findings first, with the state of their audit
   python paper_audit.py next [N]            the next N papers with no fresh audit (paths, one per line)

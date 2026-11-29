@@ -762,7 +762,7 @@ The fault these rules catch most often is one object called by several names.
 - P0750 A reference word in lower case before \ref; a numbered item takes a capital (Theorem~\ref{...}, Section~\ref{...}).
 - P0751 An equation cited with \ref prints a bare number; use \eqref.
 - P0752 Double parentheses: \eqref already prints them.
-- P0753 'Theorem' in front of a label that is not a theorem's. 4 Aug: 'Many of the Lemma and Cor are cited as theorems'.
+- P0753 'Theorem' in front of a label that is not a theorem's. Call each result by the kind of statement it is.
 - P0754 'Lemma' in front of a label that is not a lemma's.
 - P0755 'Corollary' in front of a label that is not a corollary's.
 - P0756 'Proposition' in front of a label that is not a proposition's.
@@ -789,7 +789,7 @@ The fault these rules catch most often is one object called by several names.
 - P0774 'etc.' or 'and so on' leaves the list to the reader; finish the list or state the rule.
 - P0775 'For any' reads as 'for every' or as 'for some'; write the one meant.
 - P0776 A constant in a statement with no word on what it depends on.
-- P0777 A step is waved through ('a straightforward computation shows'). Write the computation. 1 Oct: 'details written out ... so that someone can sit down and read it'.
+- P0777 A step is waved through ('a straightforward computation shows'). Write the computation. A reader should be able to sit down and follow every step.
 - P0778 A 'standard argument' with no citation and no proof; cite a place where it is written out, or write it.
 - P0779 A proof or a step is omitted. A referee wrote 'the proof is too compressed for a journal submission' (10 Jun); give it, in an appendix if long.
 - P0780 Four or more steps are settled by 'similarly'; write the first of each kind in full and say what changes.
@@ -808,8 +808,8 @@ The fault these rules catch most often is one object called by several names.
 
 ## structure (30)
 
-- P0793 A table of contents in the paper. 16 May: no table of contents in the main pdf.
-- P0794 An appendix typed as \section{Appendix ...}; use \appendix and then \section{...}, so it is lettered and reads 'Appendix A' (5 Oct: 'Rebuild the PDF so the appendices read Appendix').
+- P0793 A table of contents in the paper; a paper carries none.
+- P0794 An appendix typed as \section{Appendix ...}; use \appendix and then \section{...}, so it is lettered and reads 'Appendix A'.
 - P0795 A heading ends with a period or a colon.
 - P0796 A formula in a heading breaks bookmarks and running heads; name the object in words or use \texorpdfstring.
 - P0797 A heading of more than twelve words; a heading names the section.
@@ -838,7 +838,7 @@ The fault these rules catch most often is one object called by several names.
 - P0817 A long formula in the abstract; say it in words and leave the formula to the introduction.
 - P0818 A footnote or a cross-reference in the abstract; it is lost where the abstract is shown alone.
 - P0819 The abstract has more than one paragraph.
-- P0820 An arXiv number or a link in the abstract. 17 Jul: 'remove the arxiv part from the abstract, just cite the paper'.
+- P0820 An arXiv number or a link in the abstract. Cite the work in the introduction instead.
 - P0821 The abstract opens on how important the field is; open on the result.
 - P0822 An abbreviation in the abstract; write it out (the abstract is read alone).
 - P0823 A forced line break in the title.
@@ -873,7 +873,7 @@ The fault these rules catch most often is one object called by several names.
 - P0849 ibid. or loc. cit.; repeat the \cite.
 - P0850 'To appear', 'submitted' or 'in preparation' with nothing the reader can open; give the arXiv number, or check whether it has appeared.
 - P0851 A private communication as a reference; say in the text who told you what, with permission, or find a source one can read.
-- P0852 Four or more 'see e.g.' or 'references therein'; say what each cited work proves (11 Nov: cite every earlier partial result).
+- P0852 Four or more 'see e.g.' or 'references therein'; say what each cited work proves, and cite every earlier partial result.
 
 ## voice (46)
 
@@ -915,8 +915,8 @@ The fault these rules catch most often is one object called by several names.
 - P0888 i.e. and e.g. followed by a comma in one place and not in another; keep one.
 - P0889 'a' where 'an' is needed, or the reverse.
 - P0890 A confusable word (principle/principal, discreet/discrete, loose/lose, then/than, dependant).
-- P0891 A misspelling. 9 Jul: 'every typo is fixed'.
-- P0892 A misspelled mathematical word. 9 Jul: 'every typo is fixed, every definition makes sense'.
+- P0891 A misspelling; every typo is fixed before posting.
+- P0892 A misspelled mathematical word; every typo is fixed and every definition makes sense.
 - P0893 A mass noun in the plural, or 'data is'; data are, software is, evidence is.
 - P0894 A usage slip (comprised of, different than, more optimal, very unique).
 - P0895 Firstly, secondly, last but not least; use first, second, finally, or number the steps.
@@ -930,7 +930,7 @@ The fault these rules catch most often is one object called by several names.
 - P0900 A \label before the \caption in a float; it then points at the section, not the figure.
 - P0901 A float forced with [h] or [H]; use [tbp] and let LaTeX place it.
 - P0902 A raster image; plots go in as vector PDF so lines and text stay sharp.
-- P0903 A figure file with a working name (final2, test, copy, a space). 9 May: 'they should be read like they are off the press, no history'.
+- P0903 A figure file with a working name (final2, test, copy, a space). Names read as if off the press, with no history.
 - P0904 An absolute or far-relative path in \includegraphics or \input; the source must compile from the repository.
 - P0905 \hline in a table; use booktabs (\toprule, \midrule, \bottomrule).
 - P0906 Vertical rules in a table; drop them.
@@ -948,7 +948,7 @@ The fault these rules catch most often is one object called by several names.
 - P0918 Error bars or a shaded band with no statement of what they are (standard error, one deviation, 95% interval, over how many runs).
 - P0919 A p-value or 'statistically significant' with no test named.
 - P0920 A correlation described by an adjective; give the coefficient and the sample size.
-- P0921 A 'representative run' with no word on the others; say how it was chosen and where all runs are. 2 Sep: all simulation results go in the paper.
+- P0921 A 'representative run' with no word on the others; say how it was chosen and where all runs are. All simulation results go in the paper.
 - P0922 A Sharpe or Sortino ratio with no risk-free rate, return frequency or annualisation stated.
 - P0923 A benchmark with no word on dividends; say total return or price only.
 - P0924 A drawdown with no word on how it is measured (daily closes or intraday marks; realised, or a solved target).
@@ -963,7 +963,7 @@ The fault these rules catch most often is one object called by several names.
 - P0930 An obsolete package (epsfig, subfigure, times, fullpage); use graphicx, subcaption, a current font package, geometry.
 - P0931 cleveref is loaded before hyperref; it must come after.
 - P0932 A drafting package is still loaded (showkeys, todonotes, lineno, changes, lipsum); remove it for the posted version.
-- P0933 Coloured text in the body; revision colour comes out before posting (9 Jul 'make any change in blue' was for his reading copy).
+- P0933 Coloured text in the body; revision colour comes out before posting; a coloured copy is only for reading the changes.
 - P0934 Struck-out, highlighted or change-tracked text is left in.
 - P0935 A margin note or todo is left in.
 - P0936 Hidden text (\iffalse); arXiv publishes the source, so delete what is not in the paper.
@@ -989,7 +989,7 @@ The fault these rules catch most often is one object called by several names.
 - P0956 A footnote mark before the punctuation; it goes after (word.\footnote{...}).
 - P0957 Underlined words; emphasis in print is italic (\emph).
 - P0958 A proof or its end mark typed by hand; use the proof environment (\qedhere moves the mark onto a display).
-- P0959 A theorem heading typed by hand in bold; use a \newtheorem environment so it is numbered, labelled and cited by \ref (4 Aug: 'fix the latex setup so that this never happens again').
+- P0959 A theorem heading typed by hand in bold; use a \newtheorem environment so it is numbered, labelled and cited by \ref.
 - P0960 An equation number typed by hand (\tag{3}, \eqno); let LaTeX number it and use \label.
 - P0961 Labels with no prefix (three or more); use thm:, lem:, prop:, cor:, def:, eq:, sec:, fig:, tab:, app:, so a wrong reference word shows in the source.
 - P0962 \nocite{*} prints every entry of the .bib file, cited or not.
@@ -1006,7 +1006,7 @@ The fault these rules catch most often is one object called by several names.
 - P0970 An internal problem number (P0341) in the paper; cite the problem by its source and its number there.
 - P0971 Workshop vocabulary (mesh claim, scar card, audit pass, the owner) in a paper; the paper states mathematics.
 - P0972 A machine name of ours is in the source; say 'a desktop computer' with its processor and memory if the hardware matters.
-- P0973 A history word in a label or file name (migrated, _old, _v2, _final, round2). 9 May: 'in no paper use things like migratedfromMain-App.B, they should be read like they are off the press, no history'.
+- P0973 A history word in a label or file name (migrated, _old, _v2, _final, round2). A label like migratedfromMain-App.B tells the reader about the drafting; names read as if off the press.
 - P0974 'Supplementary material' with no location; say which appendix or which file of the repository.
 - P0975 Code or data said to be available with no address in the sentence.
 - P0976 A draft marking (confidential, preliminary draft, work in progress) is in the source.
@@ -1029,7 +1029,7 @@ The fault these rules catch most often is one object called by several names.
 
 ## terms (634)
 
-- P0990 One symbol is called by different nouns. 5 Oct: 'Give Wdrv one name and replace "the sample"'
+- P0990 One symbol is called by different nouns; give each object one name.
 - P0991 One compound is written two ways (hyphen, space or closed)
 - P0992 One term appears with and without capitals
 - P0993 An abbreviation is never written out
@@ -1041,7 +1041,7 @@ The fault these rules catch most often is one object called by several names.
 
 ## notation (154)
 
-- P0999 A symbol appears with nothing near its first use saying what it is. 1 Oct: 'there is an e_ell first appearing in the first displayed equations on page 2, what is it?'
+- P0999 A symbol appears with nothing near its first use saying what it is. Say what it is where it first appears.
 - P1000 No notation appendix (symbol, meaning, where it first appears)
 - P1001 The notation appendix and the text disagree
 - P1002 One symbol is introduced twice ('let X be ...' in two places)
@@ -1055,7 +1055,7 @@ The fault these rules catch most often is one object called by several names.
 
 ## references (1)
 
-- P1010 The word before \ref does not match the thing the label is on. 4 Aug: 'Many of the Lemma and Cor are cited as theorems'
+- P1010 The word before \ref does not match the thing the label is on; a lemma is cited as a lemma, a corollary as a corollary.
 
 ## latex (44)
 
@@ -1071,9 +1071,9 @@ The fault these rules catch most often is one object called by several names.
 
 ## structure (30)
 
-- P1020 A definition is given in running text. 5 Oct: 'There is no numbered Definition and no reference'
-- P1021 The map of the paper. 5 Oct: 'Expand the roadmap into a real map of the paper ... more like a tree or table'
-- P1022 Acknowledgements and funding. 5 Oct: 'put the funding and acknowledgement before the appendix'
+- P1020 A definition is given in running text. Make it a numbered Definition with a label.
+- P1021 The map of the paper. It is a tree or a table of what each section proves.
+- P1022 Acknowledgements and funding. They come before the appendix.
 - P1023 A section with exactly one subsection
 - P1024 Headings mix title case and sentence case
 - P1025 Two headings with the same words
@@ -1091,9 +1091,9 @@ The fault these rules catch most often is one object called by several names.
 
 ## abstract and title (20)
 
-- P1034 The abstract is long. 21 Sep: 'make the abstract for this paper half as long ... abstracts should be shorter'
-- P1035 Title capitals. 10 Nov: 'change the title to lower case with capital first letters, the way papers look'
-- P1036 A number in the abstract does not appear in the body. 26 Apr: the abstract agrees with the later text
+- P1034 The abstract is long. An abstract is three or four sentences.
+- P1035 Title capitals. Capitalise it the way journals print titles.
+- P1036 A number in the abstract does not appear in the body. The abstract agrees with the body.
 - P1037 The abstract uses symbols it does not define
 - P1038 No subject classification or keywords
 
@@ -1124,28 +1124,28 @@ The fault these rules catch most often is one object called by several names.
 ## events (48)
 
 - P1054 One word for one thing. Before you add a paragraph, list the objects it names and use the names the paper already uses (python pw1k.py lint FILE --chapter terms).
-- P1055 5 Oct, from a referee's list: 'Give Wdrv one name and replace "the sample"'. A second noun for the same object reads as a second object.
+- P1055 A second noun for the same object reads as a second object; give each object one name and keep it.
 - P1056 A new symbol gets its meaning in the sentence where it first appears, and a row in the notation appendix (python pw1k.py notation FILE --write notation.tex).
-- P1057 1 Oct: 'details written out, and more details in the proof, the way a mathematical paper is SUPPOSED to be written, so that someone can sit down and read it'.
-- P1058 17 Aug: 'use the original latex code ... copy it, don't modify the original code'. Work on a copy of his source.
-- P1059 9 Jul: 'keep the large majority of its current structure'. Revise inside the structure; do not reorder sections unasked.
-- P1060 27 Jun: 'only using the notations in the papers i downloaded, my notation, so that all of that stays consistent'. Take symbols from his earlier papers on the subject.
-- P1061 12 May: 'DONT change the name of the paper ever'. The title stays unless he asks.
-- P1062 12 May: 'you removed the wrong figure'. Before deleting a float, name it by label and caption and check it is the one meant.
-- P1063 13 May: merge two tables so nothing is duplicated; one number is printed in one place.
-- P1064 1 Oct, for that paper: 'put the numerics first, the theory second, and put all proof in the appendix'. Ask which order this paper takes before moving sections.
-- P1065 21 Sep: abstracts should be shorter. State the result in three or four sentences.
-- P1066 16 Sep: cite the author's own earlier work and his advisors' where it is relevant.
-- P1067 15 Sep: 'write this like a professional math paper'. A sentence about the paper, the search or the drafting goes; a sentence about the mathematics stays.
-- P1068 The AI declaration is written only when he asks for one: a short record of which system did what.
-- P1069 5 Oct: a definition the paper relies on is a numbered Definition with a reference, not a paragraph.
-- P1070 5 Oct: the map of the paper is a tree or a table of what each section proves and what it uses, not one sentence per section.
+- P1057 Write the details out, in the proofs too, so that a reader can sit down and follow every step.
+- P1058 Work on a copy of the author's LaTeX source; the original stays untouched.
+- P1059 Revise inside the paper's current structure; do not reorder sections unasked.
+- P1060 Take symbols from the author's earlier papers on the subject, so the notation stays consistent across papers.
+- P1061 The title of a paper never changes unless the author asks.
+- P1062 Before deleting a float, name it by label and caption and check it is the one meant.
+- P1063 When two tables overlap, merge them so nothing is duplicated; one number is printed in one place.
+- P1064 Some papers put numerics first, theory second and every proof in an appendix; ask which order this paper takes before moving sections.
+- P1065 Keep the abstract short: state the result in three or four sentences.
+- P1066 Cite the author's own earlier work, and that of the author's advisors, where it is relevant.
+- P1067 Write it as a professional mathematics paper: a sentence about the paper, the search or the drafting goes; a sentence about the mathematics stays.
+- P1068 The AI declaration is a short record of which system did what.
+- P1069 A definition the paper relies on is a numbered Definition with a reference, not a paragraph.
+- P1070 The map of the paper is a tree or a table of what each section proves and what it uses, not one sentence per section.
 - P1071 A word chosen in the abstract is the word used in the theorem, the proof, the caption and the README.
-- P1072 When two papers of his treat the same object, the second uses the first's name and symbol for it, and cites it.
+- P1072 When two papers of the author treat the same object, the second uses the first's name and symbol for it, and cites it.
 - P1073 A remark that only repeats the theorem in other words is cut; a remark says what the theorem does not.
 - P1074 Every hypothesis of a theorem is used in its proof, and the proof says where.
 - P1075 A constant gets one letter per meaning; if C may change from line to line, the notation paragraph says so.
-- P1076 Read the introduction as a first reader would: PTRF declined a paper of his on the editing of its introduction (12 Nov).
+- P1076 Read the introduction as a first reader would; an editor decides on the first pages.
 - P1077 A term defined once in italics is never set in quotes later, and never replaced by a near-synonym for variety.
 - P1078 Each new entry is checked against its DOI or arXiv record: authors, title, year, volume, pages, article number.
 - P1079 One form for every entry: names (initials first or last, not both), journal abbreviations, en dashes in page ranges, DOI form.
@@ -1155,18 +1155,18 @@ The fault these rules catch most often is one object called by several names.
 - P1083 A reference is something the reader can open; 'in preparation' and 'private communication' are not.
 - P1084 Read the log, not only the PDF: undefined references, multiply defined labels, overfull lines wider than 5pt, missing characters.
 - P1085 Compile twice and look at the page where each theorem is cited: the word before the number must be the word on the statement.
-- P1086 13 May: a broken cross-reference printed as raw label text. Search the PDF text for '??' and for label names.
+- P1086 A broken cross-reference printed as raw label text. Search the PDF text for '??' and for label names.
 - P1087 Look at the pages, not only the text: an overline or a hat lost by a text extractor is still on the page, and a symbol missing from a font is not.
 - P1088 After compiling, run python pw1k.py notation FILE and compare its first-appearance column with the notation appendix.
-- P1089 16 May: no table of contents in the main pdf.
-- P1090 5 Oct: check that appendix headings read 'Appendix A', and that acknowledgements and funding come before the appendix.
+- P1089 No table of contents in the posted PDF.
+- P1090 Check that appendix headings read 'Appendix A', and that acknowledgements and funding come before the appendix.
 - P1091 The PDF title, author and running head agree with the title page.
 - P1092 arXiv and GitHub publish the source: delete commented-out text, \iffalse blocks, unused figures and old files before pushing.
 - P1093 The README title, the repository description and the paper's title are the same words.
-- P1094 9 May: file names, labels and commit messages read as off the press; no history words (old, final, v2, migrated, round).
+- P1094 File names, labels and commit messages read as off the press; no history words (old, final, v2, migrated, round).
 - P1095 A public paper links only public things: no private repository, no internal problem number, no machine or agent name.
 - P1096 The posted PDF is the one compiled from the pushed source; rebuild it after the last edit and compare the dates.
-- P1097 17 Jul: the declaration says the paper is part of a broader research project on AI proving problems; keep it to that and the list of systems.
+- P1097 The declaration says the paper is part of a broader research project on AI proving problems; keep it to that and the list of systems.
 - P1098 The funding paragraph is the standing one; the finished grant NSF OISE-2401227 is not in it.
 - P1099 Run python pw1k.py lint FILE once more on the exact file being pushed; a rule of weight 7 or more is fixed before the push.
 - P1100 The abstract on the hosting page (GitHub, Zenodo, ResearchGate) is the abstract of the paper, with formulas written so that they read as plain text.

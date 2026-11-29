@@ -9,8 +9,8 @@ skip_ack = only an acknowledgment or funding section is exempt (a declaration ma
 
 Where the rules come from: the opinion Probability Theory and Related Fields sent on 11 Nov 2026 (the novelty named in
 labels nobody outside the paper knows, old proofs carried over, "does not appear to have undergone a thorough editing
-process"), an earlier referee's "generic and mechanical", and his own orders on papers (10 Jun, 15 Sep, 4 Oct, 1 Nov,
-2 Nov, 11 Nov, 12 Nov 2026).
+process"), an earlier referee's "generic and mechanical", and the author's standing rules on papers
+(PAPER_RULES.md).
 """
 import datetime
 import sys
@@ -651,7 +651,7 @@ def f25(d):
         got = sorted(set(re.findall(pat, t)))
         if got:
             out.append((0, "the log has %d %s: %s" % (len(got), name, ", ".join(got[:5]))))
-    # owner, 2 Nov, on a posted paper: an overfull line is not acceptable in a finished paper
+    # an overfull line is not acceptable in a finished paper
     over = [(float(a), b) for a, b in re.findall(r"Overfull \\hbox \(([\d.]+)pt too wide\)[^\n]*?lines? (\d+)", t)
             if float(a) > 1.0]
     if over:
@@ -679,7 +679,7 @@ CODE_LINE = re.compile(r"\b(?:code|data|scripts?|computations?|notebooks?|softwa
 
 
 def f51(d):
-    """What every posted paper carries (his 2 Nov order; PAPER_RULES.md): a funding statement and an AI declaration
+    """What every posted paper carries (PAPER_RULES.md): a funding statement and an AI declaration
     (MUST), the author's affiliation and a data-and-code line."""
     if d.words < 800 or application_doc(d):
         return []
@@ -1369,7 +1369,7 @@ def T(i, kind, title, rule, must=False, **kw):
 TEXT = [
     T(1, "line", "the paper is the subject of the sentence",
       "delete the sentence, or state the mathematics it stands for; a paper states theorems, it does not describe itself "
-      "(his 15 Sep and 11 Nov orders; the PTRF referee quoted one of these)", True, pat=P01, skip_decl=True),
+      "(PAPER_RULES.md; a referee quoted one of these)", True, pat=P01, skip_decl=True),
     T(2, "line", "the manuscript's own history",
       "a paper has no earlier versions inside it; a corrected citation simply appears", True, pat=P02, skip_ack=True),
     T(3, "line", "the search is narrated",
@@ -1435,7 +1435,7 @@ TEXT = [
     T(27, "doc", "\"I\" and \"we\" mixed",
       "choose one voice for the whole paper", fn=f27),
     T(28, "line", "filler",
-      "cut \"in order to\", \"the fact that\", \"it is worth noting that\", \"plays a key role\"; the owner's 1 Nov rule: fewer words, "
+      "cut \"in order to\", \"the fact that\", \"it is worth noting that\", \"plays a key role\"; fewer words, "
       "stronger sentences, straight to the point", pat=P28, min=3),
     T(29, "line", "sentences too long to follow",
       "one statement per sentence; split at the second \"which\" or \"and\"", fn=f29),
@@ -1462,7 +1462,7 @@ TEXT = [
       min=3, skip_decl=True),
     T(51, "doc", "what every posted paper carries",
       "a funding statement, an AI declaration in its own short section, the author's affiliation, and a line saying "
-      "where the code and data are (owner rule, 2 Nov: a paper without these is not finished"
+      "where the code and data are (a paper without these is not finished"
       ")", fn=f51),
     T(52, "line", "a lemma cited as a theorem",
       "write the kind the statement has: Lemma~\\ref{lem:...}, Proposition~\\ref{prop:...}; or use \\cref and let the "
@@ -1631,7 +1631,7 @@ EVENT = [
       "page) and the log's warnings", on=("compile",), cool=7200),
     T(43, "event", "an independent audit before the paper leaves",
       "a second reader who has not seen your reasoning reads the PDF as a referee and writes AUDIT_<date>.md beside the "
-      ".tex; the author's own reread is not an audit (owner rule, 12 Nov: audit more)", on=("publish", "submit"),
+      ".tex; the author's own reread is not an audit", on=("publish", "submit"),
       check=c43, cool=1800),
     T(44, "event", "the journal is his decision",
       "where a paper is submitted is his: one short email with the proposed journal, the two closest papers it printed "
@@ -1654,7 +1654,7 @@ EVENT = [
       "the lint must come back with no MUST and no open finding of W08 W09 W11 W12 W16 W17 W19 W21 on the .tex being "
       "sent", on=("publish", "submit"), check=c49, cool=900),
     T(50, "event", "publishable as is",
-      "owner rule, 12 Nov: every paper must be publishable as is. That means, for this paper: "
+      "every paper leaves publishable as is. That means, for this paper: "
       "the lint clean (%s <tex>), an audit report newer than the text, no sentences shared with his earlier papers, "
       "the citation hooks answered, and the PDF read page by page" % LINT, on=("publish", "submit", "start"), cool=7200),
     T(56, "event", "the commit message of a paper's repository",
