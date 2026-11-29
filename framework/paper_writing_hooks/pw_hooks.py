@@ -23,6 +23,8 @@ import pw_core as C
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 RULES = "~/.claude/dreaming/paper_writing_hooks/PAPER_RULES.md"
+_VOICE = os.path.expanduser("~/brain-repo/12_cognitive_architecture/his_voice/tools/voice.py")
+VOICE = _VOICE if os.path.isfile(_VOICE) else ""
 LINT = "python ~/.claude/dreaming/paper_writing_hooks/paper_lint.py"
 AUDIT = "python ~/.claude/dreaming/paper_writing_hooks/paper_audit.py"
 
@@ -1615,9 +1617,9 @@ def c56(ch, p, ctx):
 
 
 EVENT = [
-    T(39, "event", "his rules for a paper, in one place",
-      "read %s before the first sentence, and python ~/brain-repo/"
-      "12_cognitive_architecture/his_voice/tools/voice.py brief \"<topic>\" for his own way of putting things" % RULES,
+    T(39, "event", "the paper rules, in one place",
+      "read %s before the first sentence" % RULES + (
+          ", and python %s brief \"<topic>\" for the author's own way of putting things" % VOICE if VOICE else ""),
       on=("start",)),
     T(40, "event", "the novelty in three sentences, before writing",
       "write down: (1) what was proved before, with the citation and theorem number; (2) why that argument does not give "
