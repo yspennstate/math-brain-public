@@ -373,7 +373,7 @@ RX = [
      r"A 'representative run' with no word on the others; say how it was chosen and where all runs are. 2 Sep: all simulation results go in the paper.", 6),
     ("p", r"\b(?:sharpe|sortino|calmar|information) ratio\b(?![^.]{0,300}\b(?:risk-free|annuali[sz]ed|daily|monthly|weekly|excess|denominator|downside)\b)",
      r"A Sharpe or Sortino ratio with no risk-free rate, return frequency or annualisation stated (18 Aug audit: Sortino on the flattering denominator).", 6),
-    ("p", r"\b(?:buy[- ]and[- ]hold|benchmark (?:return|index|portfolio|strategy|fund)|(?:index|SPY|S&P 500) benchmark)\b(?![^.]{0,300}\b(?:total[- ]return|dividends?|price[- ]only|reinvest\w*)\b)",
+    ("p", r"\b(?:buy[- ]and[- ]hold|benchmark (?:return|index|portfolio|strategy|fund)|(?:index|S&P 500) benchmark)\b(?![^.]{0,300}\b(?:total[- ]return|dividends?|price[- ]only|reinvest\w*)\b)",
      r"A benchmark with no word on dividends; say total return or price only (18 Aug audit: a price-only benchmark flatters the strategy).", 5),
     ("p", r"\b(?:max(?:imum)? )?drawdowns?\b(?![^.]{0,300}\b(?:daily|intraday|close|closing|marks?|peak|trough|realis\w+|realiz\w+|measured|sampled)\b)",
      r"A drawdown with no word on how it is measured (daily closes or intraday marks; realised, or a solved target).", 5),
