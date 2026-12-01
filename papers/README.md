@@ -1,5 +1,8 @@
 # Papers
 
+**Required for every new or revised paper:** follow [the research provenance, human contribution, and AI-assistance standard](AI_PROVENANCE_README.md). The source package must include a contribution ledger and an audit record; the manuscript must accurately distinguish human authorship, agent assistance, internal verification, and external peer review.
+
+
 The paper on the brain itself, with the tests described in `../TESTS.md`, is in `math-brain-2026-10-24/` (PDF and LaTeX source).
 
 [PRIOR_WORK.md](PRIOR_WORK.md) gives, for each paper in `public/`, its abstract and the works its text cites most often, and [../results/CREDITS.md](../results/CREDITS.md) lists every author our papers cite. Both are generated from the papers' own sources.
