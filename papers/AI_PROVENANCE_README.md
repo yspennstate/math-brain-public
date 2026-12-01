@@ -134,3 +134,7 @@ This policy follows established distinctions between authorship, contributorship
 - Nature Portfolio, [“Artificial Intelligence (AI)” editorial policy](https://www.nature.com/nature-portfolio/editorial-policies/ai).
 
 Target-journal instructions control when they are stricter. Record the policy and access date used for each submission because publisher rules change.
+
+## Ready-to-copy package
+
+Start each project with the [paper provenance package template](provenance-template/README.md). Fill it during the research rather than reconstructing the workflow at submission time.
