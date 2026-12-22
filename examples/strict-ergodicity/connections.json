@@ -1,0 +1,429 @@
+{
+  "title": "Strict ergodicity and entropy on closed smooth manifolds",
+  "version": 1,
+  "date": "2026-12-22",
+  "status": "OPEN",
+  "scope": "Mathematical reading graph. Links mark logical roles and research questions. No open implication is used as a theorem.",
+  "sources": {
+    "H": "https://emis.de/ft/10214#page=6",
+    "RH": "https://www.fing.edu.uy/~jana/www/publications_files/2006dcds.pdf#page=4",
+    "LT": "https://arxiv.org/abs/2608.15825",
+    "S": "https://arxiv.org/abs/0812.2944",
+    "BPS": "https://arxiv.org/abs/2409.01798",
+    "BB": "https://arxiv.org/abs/2506.18238",
+    "FH": "https://arxiv.org/abs/1012.1103"
+  },
+  "nodes": [
+    {
+      "id": "hm",
+      "kind": "question",
+      "statement": "Herman §4.10. Must every smooth strictly ergodic diffeomorphism of a compact connected manifold have zero topological entropy?",
+      "ref": "H"
+    },
+    {
+      "id": "rh",
+      "kind": "question",
+      "statement": "Global uniqueness with positive entropy, allowing a proper support",
+      "ref": "RH"
+    },
+    {
+      "id": "ue",
+      "kind": "definition",
+      "statement": "One invariant Borel probability"
+    },
+    {
+      "id": "min",
+      "kind": "definition",
+      "statement": "Every orbit is dense"
+    },
+    {
+      "id": "full",
+      "kind": "definition",
+      "statement": "Positive mass on every nonempty open set"
+    },
+    {
+      "id": "eq",
+      "kind": "lemma",
+      "statement": "Under uniqueness, full support is equivalent to minimality. Every nonempty closed invariant subset supports an invariant probability by orbit averaging."
+    },
+    {
+      "id": "var",
+      "kind": "classical",
+      "statement": "With one invariant law the variational principle gives its entropy as the topological entropy."
+    },
+    {
+      "id": "lin",
+      "kind": "prior art",
+      "statement": "Lin and Tian realize prescribed entropy data on a minimal subsystem with fixed points outside.",
+      "ref": "LT"
+    },
+    {
+      "id": "extra",
+      "kind": "obstruction",
+      "statement": "A fixed point outside the subsystem gives a second probability."
+    },
+    {
+      "id": "hom",
+      "kind": "prior art",
+      "statement": "Herman's homogeneous examples have minimality and positive entropy but more than one invariant probability.",
+      "ref": "S"
+    },
+    {
+      "id": "hyp",
+      "kind": "classical",
+      "statement": "A hyperbolic ergodic law of positive entropy for a smooth diffeomorphism yields a periodic orbit by Pesin closing.",
+      "ref": "S"
+    },
+    {
+      "id": "sign",
+      "kind": "classical",
+      "statement": "Ruelle's inequality applied in both directions forces exponents of both signs for positive entropy."
+    },
+    {
+      "id": "zero",
+      "kind": "necessary",
+      "statement": "Some exponent must vanish in any counterexample, so the dimension must be at least three."
+    },
+    {
+      "id": "sun",
+      "kind": "prior art",
+      "statement": "Sun's fiber criterion uses the absence of zero fiber exponents to obtain atomic conditionals.",
+      "ref": "S"
+    },
+    {
+      "id": "center",
+      "kind": "question",
+      "statement": "What survives when the fiber has neutral directions?"
+    },
+    {
+      "id": "ose",
+      "kind": "classical",
+      "statement": "An ergodic derivative cocycle has measurable Lyapunov subspaces. They need not be continuous."
+    },
+    {
+      "id": "proj",
+      "kind": "test",
+      "statement": "Projectivize the derivative and integrate one-step logarithmic expansion over invariant lifts."
+    },
+    {
+      "id": "reach",
+      "kind": "test",
+      "statement": "Can an invariant field of directions force an orbit to avoid a ball even without a foliation?"
+    },
+    {
+      "id": "rel",
+      "kind": "test",
+      "statement": "Over a fixed base orbit try retaining separated orbit segments that avoid prescribed fiber sets."
+    },
+    {
+      "id": "bps",
+      "kind": "prior art",
+      "statement": "Regularity of continuous cocycles over minimal systems has a Baire category dichotomy.",
+      "ref": "BPS"
+    },
+    {
+      "id": "bb",
+      "kind": "prior art",
+      "statement": "Positive limsup expansion on a set of positive volume imposes a generalized u-Gibbs constraint.",
+      "ref": "BB"
+    },
+    {
+      "id": "inter",
+      "kind": "test",
+      "statement": "Compare finite-time singular values on dense sets of full mass for different measures."
+    },
+    {
+      "id": "pack",
+      "kind": "test",
+      "statement": "Distinguish packing entropy of residual sets from Bowen entropy.",
+      "ref": "FH"
+    },
+    {
+      "id": "loss",
+      "kind": "obstruction",
+      "statement": "A limit of smooth maps can gain entropy. Preserving a fixed proper closed invariant set still prevents minimality."
+    },
+    {
+      "id": "unif",
+      "kind": "lemma",
+      "statement": "If a continuous additive observable has a positive integral for every invariant probability on a compact invariant set, long averages there are uniformly positive by empirical compactness."
+    },
+    {
+      "id": "open",
+      "kind": "question",
+      "statement": "Can one defeat or exploit simultaneous nonuniformity in space and time when a zero exponent is unavoidable?"
+    }
+  ],
+  "links": [
+    {
+      "source": "hm",
+      "type": "requires",
+      "target": "ue"
+    },
+    {
+      "source": "hm",
+      "type": "requires",
+      "target": "min"
+    },
+    {
+      "source": "hm",
+      "type": "connects",
+      "target": "rh"
+    },
+    {
+      "source": "hm",
+      "type": "tested_by",
+      "target": "var"
+    },
+    {
+      "source": "hm",
+      "type": "tested_by",
+      "target": "zero"
+    },
+    {
+      "source": "hm",
+      "type": "tested_by",
+      "target": "proj"
+    },
+    {
+      "source": "hm",
+      "type": "tested_by",
+      "target": "rel"
+    },
+    {
+      "source": "rh",
+      "type": "requires",
+      "target": "ue"
+    },
+    {
+      "source": "rh",
+      "type": "requires",
+      "target": "var"
+    },
+    {
+      "source": "eq",
+      "type": "uses",
+      "target": "ue"
+    },
+    {
+      "source": "eq",
+      "type": "uses",
+      "target": "min"
+    },
+    {
+      "source": "eq",
+      "type": "uses",
+      "target": "full"
+    },
+    {
+      "source": "hm",
+      "type": "reduced_by",
+      "target": "eq"
+    },
+    {
+      "source": "lin",
+      "type": "obstructed_by",
+      "target": "extra"
+    },
+    {
+      "source": "extra",
+      "type": "violates",
+      "target": "ue"
+    },
+    {
+      "source": "hom",
+      "type": "illustrates",
+      "target": "min"
+    },
+    {
+      "source": "hom",
+      "type": "violates",
+      "target": "ue"
+    },
+    {
+      "source": "hom",
+      "type": "motivates",
+      "target": "center"
+    },
+    {
+      "source": "hom",
+      "type": "motivates",
+      "target": "rel"
+    },
+    {
+      "source": "sun",
+      "type": "informs",
+      "target": "center"
+    },
+    {
+      "source": "zero",
+      "type": "uses",
+      "target": "hyp"
+    },
+    {
+      "source": "zero",
+      "type": "uses",
+      "target": "min"
+    },
+    {
+      "source": "zero",
+      "type": "uses",
+      "target": "sign"
+    },
+    {
+      "source": "sign",
+      "type": "uses",
+      "target": "var"
+    },
+    {
+      "source": "hyp",
+      "type": "obstructs",
+      "target": "min"
+    },
+    {
+      "source": "center",
+      "type": "uses",
+      "target": "ose"
+    },
+    {
+      "source": "center",
+      "type": "tested_by",
+      "target": "rel"
+    },
+    {
+      "source": "center",
+      "type": "tested_by",
+      "target": "proj"
+    },
+    {
+      "source": "proj",
+      "type": "uses",
+      "target": "ose"
+    },
+    {
+      "source": "proj",
+      "type": "uses",
+      "target": "unif"
+    },
+    {
+      "source": "reach",
+      "type": "uses",
+      "target": "proj"
+    },
+    {
+      "source": "reach",
+      "type": "tests",
+      "target": "min"
+    },
+    {
+      "source": "rel",
+      "type": "tests",
+      "target": "ue"
+    },
+    {
+      "source": "bps",
+      "type": "connects",
+      "target": "ose"
+    },
+    {
+      "source": "bps",
+      "type": "connects",
+      "target": "inter"
+    },
+    {
+      "source": "inter",
+      "type": "uses",
+      "target": "bb"
+    },
+    {
+      "source": "inter",
+      "type": "uses",
+      "target": "full"
+    },
+    {
+      "source": "inter",
+      "type": "measured_by",
+      "target": "pack"
+    },
+    {
+      "source": "loss",
+      "type": "tests",
+      "target": "min"
+    },
+    {
+      "source": "loss",
+      "type": "connects",
+      "target": "lin"
+    },
+    {
+      "source": "open",
+      "type": "depends_on",
+      "target": "center"
+    },
+    {
+      "source": "open",
+      "type": "depends_on",
+      "target": "zero"
+    },
+    {
+      "source": "open",
+      "type": "tested_by",
+      "target": "reach"
+    },
+    {
+      "source": "open",
+      "type": "tested_by",
+      "target": "rel"
+    },
+    {
+      "source": "open",
+      "type": "tested_by",
+      "target": "inter"
+    },
+    {
+      "source": "hm",
+      "type": "constrained_by",
+      "target": "open"
+    },
+    {
+      "source": "eq",
+      "type": "connects",
+      "target": "extra"
+    },
+    {
+      "source": "eq",
+      "type": "connects",
+      "target": "loss"
+    },
+    {
+      "source": "var",
+      "type": "connects",
+      "target": "lin"
+    },
+    {
+      "source": "var",
+      "type": "connects",
+      "target": "hom"
+    },
+    {
+      "source": "unif",
+      "type": "connects",
+      "target": "ue"
+    },
+    {
+      "source": "bb",
+      "type": "connects",
+      "target": "sign"
+    },
+    {
+      "source": "ose",
+      "type": "connects",
+      "target": "sign"
+    },
+    {
+      "source": "ose",
+      "type": "connects",
+      "target": "hyp"
+    }
+  ]
+}
